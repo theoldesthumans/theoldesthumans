@@ -137,7 +137,7 @@
   }
 
   /* CHAMPION */
-  .champion-section { margin: 48px 0; }
+  .champion-section { margin: 64px 0; }
   .champion-card {
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -207,16 +207,9 @@
     color: var(--text-dim);
     text-transform: uppercase;
   }
-  .champion-age-block .live-counter {
-    font-family: 'Space Mono', monospace;
-    font-size: 13px;
-    color: var(--accent);
-    margin-top: 6px;
-    letter-spacing: 1px;
-  }
 
   /* LEADERBOARD */
-  .leaderboard-section { margin: 56px 0; }
+  .leaderboard-section { margin: 72px 0; }
   .leaderboard {
     border: 1px solid var(--border);
     background: var(--bg-card);
@@ -279,7 +272,6 @@
     font-size: 17px;
     color: #fff;
   }
-  .age-cell .d { font-size: 11px; color: var(--text-dim); font-weight: 400; }
   .gender-cell {
     font-family: 'Space Mono', monospace;
     font-size: 11px;
@@ -306,7 +298,7 @@
   .champion-info h2 a:hover { color: var(--accent); }
 
   /* ALL-TIME RECORD */
-  .record-section { margin: 64px 0; }
+  .record-section { margin: 80px 0; }
   .record-card {
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -391,7 +383,7 @@
   .record-age-stack .sub-stat span { color: var(--gold); }
 
   /* BY THE NUMBERS */
-  .numbers-section { margin: 64px 0; }
+  .numbers-section { margin: 80px 0; }
   .numbers-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -401,7 +393,7 @@
   }
   .num-card {
     background: var(--bg-card);
-    padding: 28px 24px;
+    padding: 32px 28px;
     transition: background 0.3s;
   }
   .num-card:hover { background: var(--bg-card-hover); }
@@ -426,7 +418,7 @@
   .num-detail { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
 
   /* LONGEVITY INTEL */
-  .info-section { margin: 64px 0; }
+  .info-section { margin: 80px 0; }
   .info-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -436,7 +428,7 @@
   }
   .info-card {
     background: var(--bg-card);
-    padding: 32px;
+    padding: 36px;
     transition: background 0.3s;
   }
   .info-card:hover { background: var(--bg-card-hover); }
@@ -471,7 +463,8 @@
   /* FOOTER */
   footer {
     border-top: 1px solid var(--border);
-    padding: 36px 0 48px;
+    margin-top: 24px;
+    padding: 44px 0 56px;
     text-align: center;
     font-family: 'Space Mono', monospace;
     font-size: 10px;
@@ -519,11 +512,11 @@
 
 <div class="ticker-bar">
   <div class="ticker-content">
-    ◆ CURRENT #1: ETHEL CATERHAM — 116 YEARS, 226 DAYS — UNITED KINGDOM &nbsp;&nbsp;&nbsp;
-    ◆ ALL-TIME RECORD: JEANNE CALMENT — 122 YEARS, 164 DAYS &nbsp;&nbsp;&nbsp;
+    ◆ CURRENT #1: ETHEL CATERHAM / 116 YEARS / UNITED KINGDOM &nbsp;&nbsp;&nbsp;
+    ◆ ALL-TIME RECORD: JEANNE CALMENT / 122 YEARS &nbsp;&nbsp;&nbsp;
     ◆ 100% FEMALE TOP 10 &nbsp;&nbsp;&nbsp;
-    ◆ CURRENT #1: ETHEL CATERHAM — 116 YEARS, 226 DAYS — UNITED KINGDOM &nbsp;&nbsp;&nbsp;
-    ◆ ALL-TIME RECORD: JEANNE CALMENT — 122 YEARS, 164 DAYS &nbsp;&nbsp;&nbsp;
+    ◆ CURRENT #1: ETHEL CATERHAM / 116 YEARS / UNITED KINGDOM &nbsp;&nbsp;&nbsp;
+    ◆ ALL-TIME RECORD: JEANNE CALMENT / 122 YEARS &nbsp;&nbsp;&nbsp;
     ◆ 100% FEMALE TOP 10 &nbsp;&nbsp;&nbsp;
   </div>
 </div>
@@ -531,7 +524,7 @@
 <div class="container">
 
   <header class="anim">
-    <div class="site-tag">Verified Data Only — Est. 2026</div>
+    <div class="site-tag">Verified Data Only / Est. 2026</div>
     <h1>The Oldest<br>Humans</h1>
     <p class="subtitle"><span class="live-dot"></span>LIVE LONGEVITY LEADERBOARD</p>
   </header>
@@ -553,16 +546,15 @@
         </div>
       </div>
       <div class="champion-age-block">
-        <div class="years" id="champ-years">117</div>
+        <div class="years" id="champ-years">116</div>
         <div class="years-label">Years Old</div>
-        <div class="live-counter" id="champ-counter">—</div>
       </div>
     </div>
   </section>
 
   <!-- ═══ TOP 10 ALIVE ═══ -->
   <section class="leaderboard-section anim d2">
-    <div class="section-label">Top 10 — Living</div>
+    <div class="section-label">Top 10 / Living</div>
     <div class="leaderboard">
       <div class="lb-header">
         <div>#</div><div>Name</div><div>Born</div><div>Country</div><div>Age</div><div>Sex</div>
@@ -572,7 +564,7 @@
         <div class="name-cell">Ethel Caterham</div>
         <div class="born-cell">1909</div>
         <div class="country-cell"><span class="flag">🇬🇧</span> United Kingdom</div>
-        <div class="age-cell">116 <span class="d">y 226d</span></div>
+        <div class="age-cell" data-born="1909-08-21">116</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -580,7 +572,7 @@
         <div class="name-cell">Naomi Whitehead</div>
         <div class="born-cell">1910</div>
         <div class="country-cell"><span class="flag">🇺🇸</span> United States</div>
-        <div class="age-cell">115 <span class="d">y 190d</span></div>
+        <div class="age-cell" data-born="1910-09-28">115</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -588,7 +580,7 @@
         <div class="name-cell">Lucia Laura Sangenito</div>
         <div class="born-cell">1910</div>
         <div class="country-cell"><span class="flag">🇮🇹</span> Italy</div>
-        <div class="age-cell">115 <span class="d">y 133d</span></div>
+        <div class="age-cell" data-born="1910-11-24">115</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -596,7 +588,7 @@
         <div class="name-cell">Yolanda Beltrão de Azevedo</div>
         <div class="born-cell">1911</div>
         <div class="country-cell"><span class="flag">🇧🇷</span> Brazil</div>
-        <div class="age-cell">115 <span class="d">y 81d</span></div>
+        <div class="age-cell" data-born="1911-01-15">115</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -604,7 +596,7 @@
         <div class="name-cell">Shigeko Kagawa</div>
         <div class="born-cell">1911</div>
         <div class="country-cell"><span class="flag">🇯🇵</span> Japan</div>
-        <div class="age-cell">114 <span class="d">y 311d</span></div>
+        <div class="age-cell" data-born="1911-05-30">114</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -612,7 +604,7 @@
         <div class="name-cell">Beatriz Ferreira Duarte</div>
         <div class="born-cell">1911</div>
         <div class="country-cell"><span class="flag">🇧🇷</span> Brazil</div>
-        <div class="age-cell">114 <span class="d">y 287d</span></div>
+        <div class="age-cell" data-born="1911-06-23">114</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -620,7 +612,7 @@
         <div class="name-cell">Fuyo Kishimoto</div>
         <div class="born-cell">1911</div>
         <div class="country-cell"><span class="flag">🇯🇵</span> Japan</div>
-        <div class="age-cell">114 <span class="d">y 105d</span></div>
+        <div class="age-cell" data-born="1911-12-23">114</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -628,7 +620,7 @@
         <div class="name-cell">Ilse Meingast</div>
         <div class="born-cell">1912</div>
         <div class="country-cell"><span class="flag">🇺🇸</span> United States</div>
-        <div class="age-cell">114 <span class="d">y 21d</span></div>
+        <div class="age-cell" data-born="1912-03-16">114</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -636,7 +628,7 @@
         <div class="name-cell">Anonymous (of Setagaya)</div>
         <div class="born-cell">1912</div>
         <div class="country-cell"><span class="flag">🇯🇵</span> Japan</div>
-        <div class="age-cell">113 <span class="d">y 325d</span></div>
+        <div class="age-cell" data-born="1912-05-16">113</div>
         <div class="gender-cell f">F</div>
       </div>
       <div class="lb-row">
@@ -644,7 +636,7 @@
         <div class="name-cell">Maria Jorge Esteves de Almeida</div>
         <div class="born-cell">1912</div>
         <div class="country-cell"><span class="flag">🇵🇹</span> Portugal</div>
-        <div class="age-cell">113 <span class="d">y 312d</span></div>
+        <div class="age-cell" data-born="1912-05-29">113</div>
         <div class="gender-cell f">F</div>
       </div>
     </div>
@@ -652,7 +644,7 @@
 
   <!-- ═══ ALL-TIME RECORD ═══ -->
   <section class="record-section anim d3">
-    <div class="section-label">All-Time Record — The Longest Human Life Ever Verified</div>
+    <div class="section-label">All-Time Record / The Longest Human Life Ever Verified</div>
     <div class="record-card">
       <div class="record-badge">Unbroken Since 1997</div>
       <div class="record-body">
@@ -661,19 +653,19 @@
           <div class="record-meta">
             <span><span class="flag">🇫🇷</span> Arles, France</span>
             <span style="color:var(--female);">Female</span>
-            <span>21 Feb 1875 — 4 Aug 1997</span>
+            <span>21 Feb 1875 · 4 Aug 1997</span>
           </div>
           <div class="record-bio">
-            <strong>Jeanne Calment lived through the entirety of modern history.</strong> Born in 1875 — before the telephone was patented, before the Eiffel Tower existed, before powered flight — she died in 1997 having witnessed two world wars, the moon landing, and the birth of the internet. She took up fencing at 85 and was still riding a bicycle at 100.
+            <strong>Jeanne Calment lived through the entirety of modern history.</strong> Born in 1875, before the telephone was patented, before the Eiffel Tower existed, before powered flight, she died in 1997 having witnessed two world wars, the moon landing, and the birth of the internet. She took up fencing at 85 and was still riding a bicycle at 100.
             <br><br>
-            Her record of 122 years and 164 days has stood unchallenged for nearly three decades. No living person is within five years of breaking it. Some researchers believe it may never be broken; others argue advances in medicine make it inevitable. For now, she remains — by a staggering margin — the oldest verified human being who ever lived.
+            Her record of 122 years has stood unchallenged for nearly three decades. No living person is within five years of breaking it. Some researchers believe it may never be broken; others argue advances in medicine make it inevitable. For now, she remains, by a staggering margin, the oldest verified human being who ever lived.
             <br><br>
-            <strong>Her longevity secret, according to her:</strong> olive oil, port wine, chocolate, and a sense of humour. She reportedly quit smoking at 117 — not for health reasons, but because she could no longer see well enough to light the cigarette.
+            <strong>Her longevity secret, according to her:</strong> olive oil, port wine, chocolate, and a sense of humour. She reportedly quit smoking at 117, not for health reasons, but because she could no longer see well enough to light the cigarette.
           </div>
         </div>
         <div class="record-age-stack">
           <div class="big-num">122</div>
-          <div class="big-label">Years, 164 Days</div>
+          <div class="big-label">Years</div>
           <div class="sub-stat">Record held for<br><span id="record-held">28 years</span></div>
         </div>
       </div>
@@ -690,9 +682,9 @@
         <div class="num-detail">Of all verified supercentenarians. Men rarely make it past 113.</div>
       </div>
       <div class="num-card">
-        <div class="num-value">3.2</div>
-        <div class="num-label">Avg Years at #1</div>
-        <div class="num-detail">Average reign of the world's oldest living person before they die.</div>
+        <div class="num-value">~350</div>
+        <div class="num-label">Living Supercentenarians</div>
+        <div class="num-detail">Estimated number of people alive right now aged 110 or older. Only a fraction are verified.</div>
       </div>
 
       <div class="num-card">
@@ -702,7 +694,7 @@
       </div>
 
       <div class="num-card">
-        <div class="num-value">1903</div>
+        <div class="num-value">1909</div>
         <div class="num-label">Earliest Birth (Living)</div>
         <div class="num-detail">The oldest living person was born before the Wright Brothers flew.</div>
       </div>
@@ -716,32 +708,32 @@
       <div class="info-card">
         <div class="info-card-number">01</div>
         <div class="info-card-title">The Gender Gap Is Enormous</div>
-        <div class="info-card-text">For every male supercentenarian, there are roughly seven females. The biological reasons are debated — hormonal protection, slower telomere degradation, lower risk-taking — but the statistical reality is overwhelming. The oldest verified male reached 116. The oldest female: 122. That six-year gap at the extreme end is one of the most consistent findings in longevity research.</div>
-        <div class="info-card-stat">OLDEST MALE: 116Y 54D — OLDEST FEMALE: 122Y 164D</div>
+        <div class="info-card-text">For every male supercentenarian, there are roughly seven females. The biological reasons are debated: hormonal protection, slower telomere degradation, lower risk-taking. But the statistical reality is overwhelming. The oldest verified male reached 116. The oldest female: 122. That six-year gap at the extreme end is one of the most consistent findings in longevity research.</div>
+        <div class="info-card-stat">OLDEST MALE: 116Y / OLDEST FEMALE: 122Y</div>
       </div>
       <div class="info-card">
         <div class="info-card-number">02</div>
         <div class="info-card-title">Blue Zones Aren't Magic</div>
-        <div class="info-card-text">Okinawa, Sardinia, Ikaria, Nicoya, Loma Linda — regions with unusually high concentrations of centenarians. The common thread isn't one miracle food. It's a cluster: plant-heavy diets, daily natural movement, strong social networks, sense of purpose, and moderate caloric intake. No supplements. No biohacking. Mostly structure and community.</div>
+        <div class="info-card-text">Okinawa, Sardinia, Ikaria, Nicoya, Loma Linda: regions with unusually high concentrations of centenarians. The common thread isn't one miracle food. It's a cluster: plant-heavy diets, daily natural movement, strong social networks, sense of purpose, and moderate caloric intake. No supplements. No biohacking. Mostly structure and community.</div>
         <div class="info-card-stat">5 IDENTIFIED BLUE ZONES WORLDWIDE</div>
       </div>
       <div class="info-card">
         <div class="info-card-number">03</div>
         <div class="info-card-title">Verification Is Brutal</div>
-        <div class="info-card-text">Hundreds claim to be 120+. Almost none survive scrutiny. The GRG requires birth certificates, census records, and multiple independent documents. Many claims from regions with poor record-keeping collapse under investigation. Some famous "oldest ever" cases from the early 20th century are now considered fraudulent — often involving identity confusion between parent and child.</div>
+        <div class="info-card-text">Hundreds claim to be 120+. Almost none survive scrutiny. The GRG requires birth certificates, census records, and multiple independent documents. Many claims from regions with poor record-keeping collapse under investigation. Some famous "oldest ever" cases from the early 20th century are now considered fraudulent, often involving identity confusion between parent and child.</div>
         <div class="info-card-stat">REJECTION RATE: ~95% OF 115+ CLAIMS</div>
       </div>
       <div class="info-card">
         <div class="info-card-number">04</div>
         <div class="info-card-title">The Plateau Problem</div>
-        <div class="info-card-text">After 110, mortality risk plateaus at roughly 50/50 per year — a coin flip. You're no more likely to die at 114 than at 111. This baffles researchers because it contradicts models predicting accelerating decline. Making it past 110 doesn't mean you've beaten the odds. It means the odds reset, every single year.</div>
+        <div class="info-card-text">After 110, mortality risk plateaus at roughly 50/50 per year: a coin flip. You're no more likely to die at 114 than at 111. This baffles researchers because it contradicts models predicting accelerating decline. Making it past 110 doesn't mean you've beaten the odds. It means the odds reset, every single year.</div>
         <div class="info-card-stat">~50% ANNUAL MORTALITY RATE AFTER 110</div>
       </div>
     </div>
   </section>
 
   <footer>
-    <p>THEOLDESTHUMANS.COM — VERIFIED GERONTOLOGICAL DATA</p>
+    <p>THEOLDESTHUMANS.COM / VERIFIED GERONTOLOGICAL DATA</p>
     <p style="margin-top:8px;"><a href="about.html">ABOUT</a></p>
     <p class="tagline">Nobody lives forever. But some people are really, really trying.</p>
   </footer>
@@ -755,14 +747,7 @@
     const s = Math.floor((now - BORN) / 1000);
     const d = Math.floor(s / 86400);
     const y = Math.floor(d / 365.25);
-    const rd = Math.floor(d - y * 365.25);
-    const h = Math.floor((s % 86400) / 3600);
-    const m = Math.floor((s % 3600) / 60);
-    const sec = s % 60;
     document.getElementById('champ-years').textContent = y;
-    document.getElementById('champ-counter').textContent =
-      rd + 'd ' + String(h).padStart(2,'0') + 'h ' +
-      String(m).padStart(2,'0') + 'm ' + String(sec).padStart(2,'0') + 's';
   }
   function recordYears() {
     const d = new Date(1997, 7, 4);
